@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: rgb(124, 69, 252);
+  color: white;
+}
+
+
+
+/* Instagram */
+.instagram {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+}
+
+/* left Section */
+.instagram {
+  display: flex;
+  background-color: #000000; /* Modern dark mode theme */
+  min-height: 100vh;
+  color: #ffffff;
+}
+
+/* Left Sidebar Panel Container */
+.left-bar {
+  width: 245px;
+  height: 100vh;
+  position: fixed; /* Keeps sidebar fixed to left while scrolling feed */
+  top: 0;
+  left: 0;
+  border-right: 1px solid #262626; /* Subtle dark divider line */
+  padding: 24px 12px;
+  background-color: #000000;
+}
+
+/* Inner layout structural container */
+.sidebar-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Instagram Logo Text Layout */
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  padding: 12px;
+  margin-bottom: 24px;
+  font-family: 'Grand Hotel', cursive, sans-serif; /* Fallback styles */
+}
+
+/* Navigation Menu Stack */
+.nav-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* Balanced spacing between individual rows */
+}
+
+/* Individual Link Rows */
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 16px; /* Spaces icon away from text label cleanly */
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out, transform 0.1s ease;
+}
+
+/* Smooth Interactive Hover State */
+.menu-item:hover {
+  background-color: #1a1a1a; /* Soft subtle gray highlight fill */
+}
+
+/* Active Press/Click State animation effect */
+.menu-item:active {
+  transform: scale(0.98); 
+}
+
+/* FontAwesome Icon Specific Layout Fixes */
+.menu-item i {
+  font-size: 20px;
+  width: 24px; /* Hard widths keep text labels perfectly aligned straight vertically */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Text Navigation Label Formatting */
+.menu-item span {
+  font-size: 15px;
+  font-weight: 400;
+}
+
+/* Content Area Spacer (Prevents content hiding underneath the fixed sidebar) */
+.main-content {
+  margin-left: 245px; /* Must match exact width of left-bar */
+  padding: 24px;
+  flex: 1;
+}
+
+/* Main Sectipn */
+.post-section {
+  width: 55%;
+  height: 100%;
+  background-color: blue;
+}
+
+
+/* Right Section */
+.right-section {
+  width: 25%;
+  height: 100%;
+  background-color: blueviolet;
+}
